@@ -1,0 +1,26 @@
+OLA - Testing the interface/integration between user login interface(create new acc/existing), maps
+interface, location setup interface, payment option interface.
+
+Book My show - Testing the interface/integration between user login interface(create new acc/existing), maps
+interface, ticket booking interface, ticket status interface, payment option interface, ticket cancellation interface,
+refund interface.
+
+Zomato/Swiggy - Testing the interface/integration between user login interface(create new acc/existing), delivery/dinein option interface, maps
+interface, available restaurant interface, available offers interface, cart management interface, payment option interface,
+payment gateway interface, order status interface, order cancellation interface, refund interface.
+
+Since stub/driver will be a replicate of the original module, by any chance will there be a question of authentication factor while testing on stub/driver?
+
+Equivalence partitioning test scenarios -
+Verify if textbox accepts age as 11: invalid
+Verify if textbox accepts age as 25: valid
+Verify if textbox accepts age as 92: invalid
+
+Boundary valuye analysis test scenarios -
+Verify if username accepts characters as 5: invalid
+Verify if username accepts characters as 6: valid
+Verify if username accepts characters as 7: valid
+Verify if username accepts characters as 19: valid
+Verify if username accepts characters as 20: valid
+Verify if username accepts characters as 21: invalid
+
